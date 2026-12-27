@@ -1,0 +1,13 @@
+config.json
+client_secret.json
+*token*.json
+.tts_cache/
+projects/
+gemini_inbox/*.mp4
+bin/
+assets/sfx_library/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.mp3
